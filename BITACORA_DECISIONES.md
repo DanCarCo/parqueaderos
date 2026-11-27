@@ -127,8 +127,10 @@ El código cita estas entradas como `D-xx`.
 - (2) Número promedio de usuarios presentes (L) por tipo, en estado estable.
 
 ### D-16 · Entregables y organización
-- `parqueaderos/` es el repositorio. Contiene código, pruebas, resultados, figuras, presentación, entregable final (editado por el equipo humano), README y esta bitácora.
-- El guion del video, el borrador del documento y su generador quedan fuera del repositorio, en `Supercentro/`.
+- `parqueaderos/` es el repositorio. Contiene código, pruebas, resultados, figuras, presentación, README y esta bitácora.
+- **Entregable final:** el equipo humano lo agrega manualmente en `entregable/`. El borrador automático no se versiona en el repositorio.
+- **Fuera del repositorio, en `Supercentro/`:** el guion del video, el borrador del documento con su generador, y el generador de la presentación.
+- **Notas del orador:** la presentación lleva en cada diapositiva el texto del guion correspondiente. El generador lo toma de las secciones `### Lámina N` de `guion_video.md`, así que si el guion cambia, basta con volver a generar.
 - El documento pedido es `.doc`; se genera `.docx`, que Word abre y puede "Guardar como .doc" si la plataforma lo exige.
 
 ### D-17 · Recomendación final (resultado del criterio D-10)
@@ -145,6 +147,6 @@ El código cita estas entradas como `D-xx`.
 ---
 
 ## Pendientes para el equipo humano
-- [ ] Revisar y editar el entregable (`entregable/`) con nombres, estilo propio y conclusiones del equipo.
+- [ ] Editar el borrador (en `Supercentro/`) con nombres, estilo propio y conclusiones del equipo, y subir la versión final a `entregable/`.
 - [ ] Grabar el video siguiendo el guion (en la carpeta `Supercentro/`, fuera del repositorio).
 - [x] Repositorio publicado en https://github.com/DanCarCo/parqueaderos (enlace ya incluido en el documento y la presentación).

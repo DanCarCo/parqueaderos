@@ -37,8 +37,8 @@ parqueaderos/
 ├── tests/test_modelo.py       # pruebas unitarias (verificación)
 ├── resultados/                # CSV, resumen.json, RESULTADOS.md (generados)
 ├── figuras/                   # PNG (generadas)
-├── presentacion/              # diapositivas del video + su generador
-├── entregable/                # documento final editado por el equipo
+├── presentacion/              # diapositivas del video (guion en las notas del orador)
+├── entregable/                # documento final, lo agrega el equipo manualmente
 ├── BITACORA_DECISIONES.md     # registro de decisiones de modelado
 └── requirements.txt
 ```
@@ -52,8 +52,9 @@ pip install -r requirements.txt
 python main.py               # estudio completo: ~30-60 s, regenera resultados/ y figuras/
 python main.py --rapido      # versión corta para comprobar la instalación
 python -m unittest discover -s tests -v    # pruebas de verificación
-python presentacion/generar_presentacion.py   # regenera las diapositivas
 ```
+
+La presentación (`presentacion/Presentacion_Parqueaderos_Supercentro.pptx`) trae en las notas del orador el guion de cada diapositiva.
 
 Los resultados son reproducibles porque usan una semilla fija (`config.SEMILLA`).
 
