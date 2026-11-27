@@ -93,5 +93,16 @@ Los resultados son reproducibles porque usan una semilla fija (`config.SEMILLA`)
 
 ## Autores
 
-Equipo del Diplomado en Simulación. Los nombres van en el documento entregable.
-Con apoyo de un asistente de IA en la programación y la redacción del borrador. Las decisiones están documentadas en la bitácora.
+- **Equipo del Diplomado en Simulación**: los nombres de los integrantes van en el documento entregable.
+- **Claude (Anthropic)**, coautor como asistente de IA. Participó en:
+  - el diseño y la programación del simulador;
+  - las pruebas, el análisis estadístico y las figuras;
+  - la presentación y el borrador del documento.
+
+Las decisiones de modelado quedaron registradas en la [bitácora](BITACORA_DECISIONES.md).
+El equipo humano revisa, valida y edita el entregable final.
+Los commits hechos con el asistente llevan la línea `Co-Authored-By: Claude`.
+
+## Repositorio
+
+https://github.com/DanCarCo/parqueaderos

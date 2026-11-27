@@ -350,7 +350,7 @@ def construir(r):
           font=TITULO_FONT, color=BLANCO)
     texto(s, "Simular antes de construir nos dejó probar siete decisiones sin poner un solo cajero ni "
              "hacer esperar a un solo cliente.", 0.8, 3.5, 11.5, 1.0, size=20, color=AMARILLO)
-    texto(s, ["Código, datos, figuras y bitácora de decisiones:", "github.com/<usuario>/parqueaderos"],
+    texto(s, ["Código, datos, figuras y bitácora de decisiones:", "github.com/DanCarCo/parqueaderos"],
           0.8, 5.6, 11, 1.0, size=16, color=RGBColor(0xB0, 0xBE, 0xC5))
     return prs
 

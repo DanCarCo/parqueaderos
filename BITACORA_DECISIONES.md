@@ -141,4 +141,4 @@ El código cita estas entradas como `D-xx`.
 ## Pendientes para el equipo humano
 - [ ] Revisar y editar el entregable (`entregable/`) con nombres, estilo propio y conclusiones del equipo.
 - [ ] Grabar el video siguiendo el guion (en la carpeta `Supercentro/`, fuera del repositorio).
-- [ ] Subir el repositorio a GitHub y poner el enlace en el documento.
+- [x] Repositorio publicado en https://github.com/DanCarCo/parqueaderos (enlace ya incluido en el documento y la presentación).
