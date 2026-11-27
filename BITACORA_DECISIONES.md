@@ -42,6 +42,9 @@ El código cita estas entradas como `D-xx`.
 - **Decisión:** una jornada de 12 h (10:00–22:00) que arranca con el sistema vacío.
 - **Alternativas:** 480 min (ejemplo del módulo) o corridas muy largas (no terminales).
 - **Razón:** es la jornada real de un centro comercial y deja ver el transitorio de la apertura (punto E). En las pruebas piloto, con 480 min casi toda la corrida era transitoria.
+- **Qué es una réplica:** cada réplica es **un día de operación independiente**, con números aleatorios distintos, de una salida completa (3 cajeros).
+- **Por qué no 480 min:** la fila tarda unas 5 horas (300 min, ver D-09) en llegar a su nivel normal. En una corrida de 8 h quedarían apenas 3 h de comportamiento estable.
+- **Por qué no corridas continuas de varios días:** el sistema real se vacía cada noche, así que modelarlo como una jornada que empieza vacía es más fiel. Además permite ver en la misma corrida el arranque de la mañana (punto E) y varias horas de régimen estable (puntos A–C).
 
 ### D-06 · Semillas reproducibles
 - Semilla maestra `20261127`. Cada experimento usa `SeedSequence([semilla, id])` y genera una secuencia independiente por réplica. Correr `python main.py` otra vez da exactamente los mismos números.
@@ -56,6 +59,9 @@ El código cita estas entradas como `D-xx`.
   (b) las réplicas necesarias para que el semiancho del IC95 sea ≤ 5 % de la media, n = (t·s / 0,05·x̄)².
   El resultado se redondea a la decena superior.
 - **Resultado:** Wq → 310 (estabilidad) y 210 (precisión); TS → 4 y 5. **Se usa n = 310.**
+- **Cómo se lee el 310:** la media acumulada del piloto termina en 13,33 min, así que la banda de ±2 % va de 13,06 a 13,60 min. La última vez que la curva sale de esa banda es en la réplica 310 (figura 01). La regla de precisión pide menos (210), por eso manda la de estabilidad.
+- **Por qué se dimensiona con Wq y no con TS:** cada jornada tiene unos 467 usuarios, así que el promedio de TS casi no cambia de un día a otro y se estabiliza con 4–5 réplicas. La espera depende de cómo se acumulan los usuarios lentos en la fila y varía mucho más entre días. Si se hubiera usado TS, el estudio habría quedado corto justo en la variable que decide el caso.
+- **Por qué ±2 % y ±5 %:** los umbrales los fijó el equipo; el enunciado no los da. Una banda de ±5 % habría pedido menos réplicas. Se eligió ±2 % porque la decisión depende de márgenes estrechos: la fila única cumple el umbral del 30 % con 29,4 % (D-17), y sin precisión suficiente no se podría afirmar que cumple. El costo es bajo, porque el estudio completo corre en unos 30 s.
 - **Por qué no solo "media ± varianza":** la banda media ± varianza del módulo cambia de ancho según la escala de la variable (con Wq, la varianza ≈ 30 min² sería una banda inútil). Una banda relativa de ±2 % sí se puede comparar entre variables. Las gráficas incluyen ambas cosas.
 
 ### D-09 · Detección del transitorio: Welch + MSER-5
