@@ -128,7 +128,7 @@ El código cita estas entradas como `D-xx`.
 
 ### D-16 · Entregables y organización
 - `parqueaderos/` es el repositorio. Contiene código, pruebas, resultados, figuras, presentación, README y esta bitácora.
-- **Entregable final:** el equipo humano lo agrega manualmente en `entregable/`. El borrador automático no se versiona en el repositorio.
+- **Entregable final:** el equipo humano lo agrega manualmente en `entregable/` (ver D-18). El borrador automático no se versiona en el repositorio.
 - **Fuera del repositorio, en `Supercentro/`:** el guion del video, el borrador del documento con su generador, y el generador de la presentación.
 - **Notas del orador:** la presentación lleva en cada diapositiva el texto del guion correspondiente. El generador lo toma de las secciones `### Lámina N` de `guion_video.md`, así que si el guion cambia, basta con volver a generar.
 - El documento pedido es `.doc`; se genera `.docx`, que Word abre y puede "Guardar como .doc" si la plataforma lo exige.
@@ -144,9 +144,25 @@ El código cita estas entradas como `D-xx`.
   - Se activa si la medición en campo muestra más demanda o usuarios más lentos que los supuestos.
 - Las demás alternativas no alcanzan solas: la app, la asistencia y agregar 1 cajero con filas separadas mejoran, pero no cumplen. Se pueden combinar con E1.
 
+### D-18 · Entregable final editado por el equipo (2026-11-29)
+- **Archivo:** `entregable/Carvajal_Sandoval_Velasquez_Parqueadero.docx`, fechado el 29 de noviembre de 2026.
+- **Autores:** Daniel Carvajal Correa, Jhon Edison Sandoval Barreto y Jhon Edison Velásquez Giraldo. Grupo PREICA2602B020045, docente Julián Andrés Loaiza López.
+- **Qué cambió el equipo respecto al borrador automático:**
+  - Portada con integrantes, grupo, facultad y docente, e índice de contenido.
+  - Formato APA: títulos sin numeración, viñetas y listas con estilo propio, porcentajes sin espacio ("25%").
+  - Se quitó el resumen; la estructura queda en Introducción, Objetivos (general y específicos), Metodología, Resultados (puntos A–E), Conclusiones, Anexos y Referencias, como pide el enunciado.
+  - Se resolvieron y borraron todas las notas `[NOTA PARA EL EQUIPO]`.
+  - Anexos nuevos: A (repositorio en GitHub), B (carpeta de Google Drive), C (enlace al video) y D (esta bitácora).
+  - Las referencias se reemplazaron por las guías de normas APA usadas para el formato.
+- **Qué se mantuvo:** el modelo, las cifras, las 6 tablas y las 13 figuras generadas por `main.py`, el criterio de decisión de D-10 sin cambios y la recomendación de D-17 (fila única con 3 cajeros y un 4.º cajero como contingencia).
+- **Decisiones del equipo:**
+  - No se agregó el análisis costo-beneficio opcional, porque no hay costos reales del Supercentro.
+  - El nombre del archivo usa los apellidos de los tres integrantes en lugar del formato individual `Apellido_Nombre_problemaParqueadero` del enunciado.
+- **Desde aquí:** el documento del equipo es la versión oficial. Si se vuelve a correr la simulación, las cifras del documento no se actualizan solas.
+
 ---
 
 ## Pendientes para el equipo humano
-- [ ] Editar el borrador (en `Supercentro/`) con nombres, estilo propio y conclusiones del equipo, y subir la versión final a `entregable/`.
-- [ ] Grabar el video siguiendo el guion (en la carpeta `Supercentro/`, fuera del repositorio).
+- [x] Entregable final editado por el equipo y subido a `entregable/` (D-18).
+- [ ] Grabar el video siguiendo el guion y poner su enlace en el Anexo C del entregable, que todavía está vacío.
 - [x] Repositorio publicado en https://github.com/DanCarCo/parqueaderos (enlace ya incluido en el documento y la presentación).
